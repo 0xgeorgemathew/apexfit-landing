@@ -1,0 +1,9 @@
+{
+  "name": "apexfit-landing-2026-07-28",
+  "compatibility_date": "2025-01-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  }
+}
